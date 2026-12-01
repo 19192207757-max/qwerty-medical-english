@@ -99,6 +99,67 @@ podocyte	足细胞
 proximal convoluted tubule	近端小管曲部；近曲小管
 distal convoluted tubule	远端小管曲部；远曲小管
 juxtaglomerular apparatus	球旁器；近球小体
+brush border	刷状缘
+stereocilium	静纤毛
+keratinized epithelium	角化上皮
+stratum basale	基底层
+stratum spinosum	棘层
+stratum granulosum	颗粒层
+stratum corneum	角质层
+keratinocyte	角质形成细胞
+melanocyte	黑素细胞
+sebaceous gland	皮脂腺
+eccrine sweat gland	小汗腺
+hair follicle	毛囊
+reticular connective tissue	网状结缔组织
+plasma membrane	质膜
+rough endoplasmic reticulum	粗面内质网
+Golgi apparatus	高尔基复合体
+lysosome	溶酶体
+mitochondrion	线粒体
+terminal web	终末网
+myoepithelial cell	肌上皮细胞
+salivary gland	唾液腺
+intercalated duct	闰管
+striated duct	纹状管
+esophageal gland	食管腺
+muscularis mucosae	黏膜肌层
+submucosa	黏膜下层
+muscularis externa	外肌层
+adventitia	外膜
+duodenal gland	十二指肠腺
+Peyer patch	集合淋巴小结
+enterocyte	肠吸收细胞
+enteroendocrine cell	肠内分泌细胞
+hepatic sinusoid	肝血窦
+central vein	肝小叶中央静脉
+perisinusoidal space	窦周隙；迪塞隙
+hepatic stellate cell	肝星形细胞
+centroacinar cell	泡心细胞
+zymogen granule	酶原颗粒
+terminal bronchiole	终末细支气管
+respiratory bronchiole	呼吸性细支气管
+alveolar duct	肺泡管
+alveolar sac	肺泡囊
+blood-air barrier	气血屏障
+lamellar body	板层小体
+glomerulus	肾小球
+glomerular basement membrane	肾小球基膜
+pedicel	足细胞足突
+filtration slit	滤过裂隙
+slit diaphragm	裂孔膜
+mesangial cell	系膜细胞
+macula densa	致密斑
+collecting duct	集合管
+loop of Henle	髓袢
+thymic cortex	胸腺皮质
+thymic medulla	胸腺髓质
+high endothelial venule	高内皮微静脉
+subcapsular sinus	被膜下窦
+thyroid follicle	甲状腺滤泡
+parafollicular cell	滤泡旁细胞
+zona fasciculata	肾上腺皮质束状带
+
 @embryology
 embryology	胚胎学
 gametogenesis	配子发生
@@ -200,6 +261,67 @@ paramesonephric duct	中肾旁管；苗勒管
 mesonephric duct	中肾管；沃尔夫管
 teratogen	致畸因子
 congenital anomaly	先天性异常
+primordial germ cell	原始生殖细胞
+spermatogonium	精原细胞
+primary spermatocyte	初级精母细胞
+spermatid	精子细胞
+spermiogenesis	精子形成
+oogonium	卵原细胞
+ovulation	排卵
+ampulla of uterine tube	输卵管壶腹
+trophoblastic lacuna	滋养层陷窝
+extraembryonic endoderm	胚外内胚层
+exocoelomic membrane	外体腔膜
+primary yolk sac	初级卵黄囊
+secondary yolk sac	次级卵黄囊
+chorionic plate	绒毛膜板
+primary chorionic villus	初级绒毛
+secondary chorionic villus	次级绒毛
+tertiary chorionic villus	三级绒毛
+intervillous space	绒毛间隙
+decidua basalis	底蜕膜
+decidua capsularis	包蜕膜
+decidua parietalis	壁蜕膜
+chorion frondosum	丛密绒毛膜
+chorion laeve	平滑绒毛膜
+neural induction	神经诱导
+cranial neuropore	前神经孔；头侧神经孔
+caudal neuropore	后神经孔；尾侧神经孔
+alar plate	翼板
+basal plate	基板
+anencephaly	无脑畸形
+spina bifida	脊柱裂
+surface ectoderm	表面外胚层
+somatic mesoderm	体壁中胚层
+splanchnic mesoderm	脏壁中胚层
+oropharyngeal membrane	口咽膜
+cloacal membrane	泄殖腔膜
+pharyngeal membrane	咽膜
+frontonasal prominence	额鼻突
+maxillary prominence	上颌突
+mandibular prominence	下颌突
+medial nasal prominence	内侧鼻突
+lateral nasal prominence	外侧鼻突
+intermaxillary segment	颌间段
+primary palate	初级腭
+secondary palate	次级腭
+palatal shelf	腭突
+cleft palate	腭裂
+otic vesicle	耳泡
+optic cup	视杯
+lens vesicle	晶状体泡
+septum secundum	第二隔
+truncus arteriosus	动脉干
+bulbus cordis	心球
+atrioventricular canal	房室管
+vitelline vein	卵黄静脉
+cardinal vein	主静脉
+duodenal recanalization	十二指肠再通
+Meckel diverticulum	麦克尔憩室；回肠憩室
+dorsal pancreatic bud	背侧胰芽
+ventral pancreatic bud	腹侧胰芽
+urogenital sinus	尿生殖窦
+
 @anatomy
 anatomy	解剖学
 anatomical position	解剖学姿势
@@ -301,6 +423,67 @@ dura mater	硬脑膜；硬脊膜
 brachial plexus	臂丛
 vagus nerve	迷走神经
 sciatic nerve	坐骨神经
+acromion	肩峰
+coracoid process	喙突
+glenoid cavity	关节盂
+supraspinatus	冈上肌
+infraspinatus	冈下肌
+teres minor	小圆肌
+subscapularis	肩胛下肌
+axillary artery	腋动脉
+axillary nerve	腋神经
+long thoracic nerve	胸长神经
+radial nerve	桡神经
+median nerve	正中神经
+ulnar nerve	尺神经
+musculocutaneous nerve	肌皮神经
+cubital fossa	肘窝
+cephalic vein	头静脉
+basilic vein	贵要静脉
+median cubital vein	肘正中静脉
+carpal tunnel	腕管
+flexor retinaculum	屈肌支持带
+inguinal ligament	腹股沟韧带
+femoral triangle	股三角
+femoral sheath	股鞘
+femoral canal	股管
+femoral nerve	股神经
+adductor canal	收肌管
+adductor hiatus	收肌腱裂孔
+popliteal fossa	腘窝
+common fibular nerve	腓总神经
+tibial nerve	胫神经
+great saphenous vein	大隐静脉
+small saphenous vein	小隐静脉
+anterior cruciate ligament	前交叉韧带
+posterior cruciate ligament	后交叉韧带
+sternal angle	胸骨角
+costal groove	肋沟
+costodiaphragmatic recess	肋膈隐窝
+bronchopulmonary segment	支气管肺段
+phrenic nerve	膈神经
+azygos vein	奇静脉
+coronary sinus	冠状窦
+interventricular septum	室间隔
+chordae tendineae	腱索
+papillary muscle	乳头肌
+transverse pericardial sinus	心包横窦
+lesser omentum	小网膜
+omental bursa	网膜囊
+omental foramen	网膜孔
+hepatoduodenal ligament	肝十二指肠韧带
+proper hepatic artery	肝固有动脉
+superior mesenteric vein	肠系膜上静脉
+splenic vein	脾静脉
+greater sciatic foramen	坐骨大孔
+lesser sciatic foramen	坐骨小孔
+ischial spine	坐骨棘
+pudendal nerve	阴部神经
+levator ani	肛提肌
+pectinate line	齿状线
+bladder trigone	膀胱三角
+renal hilum	肾门
+
 @biochemistry
 biochemistry	生物化学
 amino acid	氨基酸
@@ -402,6 +585,67 @@ codon	密码子
 anticodon	反密码子
 translation	翻译
 post-translational modification	翻译后修饰
+hydrophobic interaction	疏水相互作用
+chaperone	分子伴侣
+proteasome	蛋白酶体
+ubiquitin	泛素
+enzyme kinetics	酶动力学
+uncompetitive inhibition	反竞争性抑制
+mixed inhibition	混合型抑制
+transition state	过渡态
+catalytic efficiency	催化效率
+Hill coefficient	希尔系数
+oxygen dissociation curve	氧解离曲线
+Bohr effect	玻尔效应
+reduced glutathione	还原型谷胱甘肽
+glucose 6-phosphate	葡萄糖-6-磷酸
+phosphofructokinase-2	磷酸果糖激酶-2
+phosphoenolpyruvate	磷酸烯醇式丙酮酸
+pyruvate dehydrogenase complex	丙酮酸脱氢酶复合体
+lactate dehydrogenase	乳酸脱氢酶
+glucose 6-phosphatase	葡萄糖-6-磷酸酶
+pyruvate carboxylase	丙酮酸羧化酶
+malate-aspartate shuttle	苹果酸-天冬氨酸穿梭
+glycerol phosphate shuttle	甘油磷酸穿梭
+Cori cycle	科里循环；乳酸循环
+UDP-glucose	尿苷二磷酸葡萄糖
+glycogen branching enzyme	糖原分支酶
+glycogen debranching enzyme	糖原脱支酶
+glucose 6-phosphate dehydrogenase	葡萄糖-6-磷酸脱氢酶
+transketolase	转酮醇酶
+transaldolase	转醛醇酶
+ribose 5-phosphate	核糖-5-磷酸
+isocitrate dehydrogenase	异柠檬酸脱氢酶
+oxaloacetate	草酰乙酸
+ubiquinone	泛醌
+cytochrome c	细胞色素 c
+proton motive force	质子驱动力
+uncoupling protein	解偶联蛋白
+acetyl-CoA carboxylase	乙酰辅酶 A 羧化酶
+malonyl-CoA	丙二酰辅酶 A
+acyl carrier protein	酰基载体蛋白
+lipoprotein lipase	脂蛋白脂肪酶
+hormone-sensitive lipase	激素敏感性脂肪酶
+apolipoprotein	载脂蛋白
+low-density lipoprotein	低密度脂蛋白
+high-density lipoprotein	高密度脂蛋白
+acetoacetate	乙酰乙酸
+beta-hydroxybutyrate	β-羟丁酸
+carbamoyl phosphate	氨甲酰磷酸
+ornithine transcarbamylase	鸟氨酸氨甲酰转移酶
+citrulline	瓜氨酸
+argininosuccinate	精氨酸代琥珀酸
+glutamate dehydrogenase	谷氨酸脱氢酶
+tetrahydrofolate	四氢叶酸
+salvage pathway	补救合成途径
+ribonucleotide reductase	核糖核苷酸还原酶
+thymidylate synthase	胸苷酸合酶
+helicase	解旋酶
+primase	引物酶
+topoisomerase	拓扑异构酶
+polyadenylation	多聚腺苷酸化
+spliceosome	剪接体
+
 @immunology
 immunology	免疫学
 innate immunity	固有免疫；先天免疫
@@ -503,3 +747,63 @@ monoclonal antibody	单克隆抗体
 enzyme-linked immunosorbent assay	酶联免疫吸附试验
 flow cytometry	流式细胞术
 immunofluorescence	免疫荧光
+immunoglobulin domain	免疫球蛋白结构域
+hinge region	铰链区
+Fab fragment	抗原结合片段
+Fc fragment	可结晶片段
+Fc receptor	免疫球蛋白 Fc 受体
+isotype	同种型
+allotype	同种异型
+idiotype	独特型
+J chain	J 链
+polymeric immunoglobulin receptor	多聚免疫球蛋白受体
+secretory component	分泌片
+complement receptor	补体受体
+C3 convertase	C3 转化酶
+C5 convertase	C5 转化酶
+mannose-binding lectin	甘露糖结合凝集素
+properdin	备解素
+complement factor H	补体因子 H
+decay-accelerating factor	衰变加速因子
+CD59	CD59；膜反应性溶解抑制蛋白
+opsonin	调理素
+phagosome	吞噬体
+phagolysosome	吞噬溶酶体
+respiratory burst	呼吸爆发
+peptidoglycan	肽聚糖
+lipopolysaccharide	脂多糖
+type I interferon	I 型干扰素
+chemotaxis	趋化作用
+leukocyte extravasation	白细胞外渗
+selectin	选择素
+integrin	整合素
+beta-2 microglobulin	β2 微球蛋白
+transporter associated with antigen processing	抗原加工相关转运体
+invariant chain	恒定链
+CLIP	Ⅱ类分子相关恒定链肽
+HLA-DM	HLA-DM 分子
+immunoproteasome	免疫蛋白酶体
+cross-priming	交叉启动
+immune synapse	免疫突触
+CD28	CD28 共刺激受体
+CD80	CD80；B7-1
+CD86	CD86；B7-2
+CD40 ligand	CD40 配体
+CTLA-4	细胞毒性 T 淋巴细胞相关抗原 4
+PD-1	程序性死亡受体 1
+PD-L1	程序性死亡配体 1
+interferon gamma	γ 干扰素
+interleukin 2	白细胞介素 2
+interleukin 4	白细胞介素 4
+interleukin 17	白细胞介素 17
+transforming growth factor beta	转化生长因子 β
+immunoglobulin gene rearrangement	免疫球蛋白基因重排
+allelic exclusion	等位基因排斥
+receptor editing	受体编辑
+activation-induced cytidine deaminase	活化诱导的胞苷脱氨酶
+follicular dendritic cell	滤泡树突状细胞
+antibody-secreting cell	抗体分泌细胞
+immune complex deposition	免疫复合物沉积
+serum sickness	血清病
+oral tolerance	口服耐受
+thymic selection	胸腺选择
