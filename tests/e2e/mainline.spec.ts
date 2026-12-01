@@ -89,7 +89,7 @@ test.beforeEach(async ({ page }) => {
 })
 
 test('types a chapter, marks a mistake, reads each new word, and opens the next chapter', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('./')
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await expect(page.getByLabel('关闭提示')).toHaveCount(0)
   await expect.poll(() => readWord(page)).toBe(FIRST_WORD)

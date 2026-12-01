@@ -20,7 +20,7 @@ test('opens all medical dictionaries, types a phrase, and uses speech when its o
       ? route.fulfill({ status: 500, body: 'Unavailable' })
       : route.fulfill({ status: 200, contentType: 'audio/mp4', body: silentAudio })
   })
-  await page.goto('/')
+  await page.goto('./')
   await expect(page).toHaveTitle(/医学英语练习/)
   const subjects = page.getByRole('navigation', { name: '医学词库' })
   const headword = page.locator('.tooltip-info').locator('span.font-mono')
