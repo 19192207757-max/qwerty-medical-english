@@ -4,34 +4,34 @@
     "name": "组织学",
     "description": "上皮、结缔组织、肌与神经、器官显微结构",
     "url": "/dicts/medical-histology.json",
-    "length": 100
+    "length": 160
   },
   {
     "id": "medical-embryology",
     "name": "胚胎学",
     "description": "配子与受精、胚层、胎膜胎盘、器官发生",
     "url": "/dicts/medical-embryology.json",
-    "length": 100
+    "length": 160
   },
   {
     "id": "medical-anatomy",
     "name": "解剖学",
     "description": "方位与运动、骨骼肌肉、内脏、神经血管",
     "url": "/dicts/medical-anatomy.json",
-    "length": 100
+    "length": 160
   },
   {
     "id": "medical-biochemistry",
     "name": "生物化学",
     "description": "蛋白质与酶、糖脂代谢、核酸与基因表达",
     "url": "/dicts/medical-biochemistry.json",
-    "length": 100
+    "length": 160
   },
   {
     "id": "medical-immunology",
     "name": "医学免疫学",
     "description": "抗原抗体、补体、免疫应答、耐受与超敏反应",
     "url": "/dicts/medical-immunology.json",
-    "length": 100
+    "length": 160
   }
 ]

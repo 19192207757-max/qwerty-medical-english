@@ -801,5 +801,488 @@
     ],
     "usphone": "",
     "ukphone": ""
+  },
+  {
+    "name": "immunoglobulin domain",
+    "trans": [
+      "免疫球蛋白结构域"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hinge region",
+    "trans": [
+      "铰链区"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Fab fragment",
+    "trans": [
+      "抗原结合片段"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Fc fragment",
+    "trans": [
+      "可结晶片段"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Fc receptor",
+    "trans": [
+      "免疫球蛋白 Fc 受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "isotype",
+    "trans": [
+      "同种型"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "allotype",
+    "trans": [
+      "同种异型"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "idiotype",
+    "trans": [
+      "独特型"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "J chain",
+    "trans": [
+      "J 链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "polymeric immunoglobulin receptor",
+    "trans": [
+      "多聚免疫球蛋白受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secretory component",
+    "trans": [
+      "分泌片"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "complement receptor",
+    "trans": [
+      "补体受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "C3 convertase",
+    "trans": [
+      "C3 转化酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "C5 convertase",
+    "trans": [
+      "C5 转化酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mannose-binding lectin",
+    "trans": [
+      "甘露糖结合凝集素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "properdin",
+    "trans": [
+      "备解素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "complement factor H",
+    "trans": [
+      "补体因子 H"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "decay-accelerating factor",
+    "trans": [
+      "衰变加速因子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD59",
+    "trans": [
+      "CD59",
+      "膜反应性溶解抑制蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "opsonin",
+    "trans": [
+      "调理素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phagosome",
+    "trans": [
+      "吞噬体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phagolysosome",
+    "trans": [
+      "吞噬溶酶体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "respiratory burst",
+    "trans": [
+      "呼吸爆发"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "peptidoglycan",
+    "trans": [
+      "肽聚糖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lipopolysaccharide",
+    "trans": [
+      "脂多糖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "type I interferon",
+    "trans": [
+      "I 型干扰素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chemotaxis",
+    "trans": [
+      "趋化作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "leukocyte extravasation",
+    "trans": [
+      "白细胞外渗"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "selectin",
+    "trans": [
+      "选择素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "integrin",
+    "trans": [
+      "整合素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "beta-2 microglobulin",
+    "trans": [
+      "β2 微球蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transporter associated with antigen processing",
+    "trans": [
+      "抗原加工相关转运体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "invariant chain",
+    "trans": [
+      "恒定链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CLIP",
+    "trans": [
+      "Ⅱ类分子相关恒定链肽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "HLA-DM",
+    "trans": [
+      "HLA-DM 分子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunoproteasome",
+    "trans": [
+      "免疫蛋白酶体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cross-priming",
+    "trans": [
+      "交叉启动"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immune synapse",
+    "trans": [
+      "免疫突触"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD28",
+    "trans": [
+      "CD28 共刺激受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD80",
+    "trans": [
+      "CD80",
+      "B7-1"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD86",
+    "trans": [
+      "CD86",
+      "B7-2"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD40 ligand",
+    "trans": [
+      "CD40 配体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CTLA-4",
+    "trans": [
+      "细胞毒性 T 淋巴细胞相关抗原 4"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "PD-1",
+    "trans": [
+      "程序性死亡受体 1"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "PD-L1",
+    "trans": [
+      "程序性死亡配体 1"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interferon gamma",
+    "trans": [
+      "γ 干扰素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interleukin 2",
+    "trans": [
+      "白细胞介素 2"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interleukin 4",
+    "trans": [
+      "白细胞介素 4"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interleukin 17",
+    "trans": [
+      "白细胞介素 17"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transforming growth factor beta",
+    "trans": [
+      "转化生长因子 β"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunoglobulin gene rearrangement",
+    "trans": [
+      "免疫球蛋白基因重排"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "allelic exclusion",
+    "trans": [
+      "等位基因排斥"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "receptor editing",
+    "trans": [
+      "受体编辑"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "activation-induced cytidine deaminase",
+    "trans": [
+      "活化诱导的胞苷脱氨酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "follicular dendritic cell",
+    "trans": [
+      "滤泡树突状细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antibody-secreting cell",
+    "trans": [
+      "抗体分泌细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immune complex deposition",
+    "trans": [
+      "免疫复合物沉积"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "serum sickness",
+    "trans": [
+      "血清病"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oral tolerance",
+    "trans": [
+      "口服耐受"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thymic selection",
+    "trans": [
+      "胸腺选择"
+    ],
+    "usphone": "",
+    "ukphone": ""
   }
 ]

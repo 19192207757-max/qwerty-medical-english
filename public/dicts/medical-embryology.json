@@ -805,5 +805,488 @@
     ],
     "usphone": "",
     "ukphone": ""
+  },
+  {
+    "name": "primordial germ cell",
+    "trans": [
+      "原始生殖细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spermatogonium",
+    "trans": [
+      "精原细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary spermatocyte",
+    "trans": [
+      "初级精母细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spermatid",
+    "trans": [
+      "精子细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spermiogenesis",
+    "trans": [
+      "精子形成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oogonium",
+    "trans": [
+      "卵原细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ovulation",
+    "trans": [
+      "排卵"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ampulla of uterine tube",
+    "trans": [
+      "输卵管壶腹"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trophoblastic lacuna",
+    "trans": [
+      "滋养层陷窝"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "extraembryonic endoderm",
+    "trans": [
+      "胚外内胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "exocoelomic membrane",
+    "trans": [
+      "外体腔膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary yolk sac",
+    "trans": [
+      "初级卵黄囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secondary yolk sac",
+    "trans": [
+      "次级卵黄囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chorionic plate",
+    "trans": [
+      "绒毛膜板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary chorionic villus",
+    "trans": [
+      "初级绒毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secondary chorionic villus",
+    "trans": [
+      "次级绒毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tertiary chorionic villus",
+    "trans": [
+      "三级绒毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intervillous space",
+    "trans": [
+      "绒毛间隙"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "decidua basalis",
+    "trans": [
+      "底蜕膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "decidua capsularis",
+    "trans": [
+      "包蜕膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "decidua parietalis",
+    "trans": [
+      "壁蜕膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chorion frondosum",
+    "trans": [
+      "丛密绒毛膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chorion laeve",
+    "trans": [
+      "平滑绒毛膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neural induction",
+    "trans": [
+      "神经诱导"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cranial neuropore",
+    "trans": [
+      "前神经孔",
+      "头侧神经孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "caudal neuropore",
+    "trans": [
+      "后神经孔",
+      "尾侧神经孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "alar plate",
+    "trans": [
+      "翼板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "basal plate",
+    "trans": [
+      "基板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anencephaly",
+    "trans": [
+      "无脑畸形"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spina bifida",
+    "trans": [
+      "脊柱裂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "surface ectoderm",
+    "trans": [
+      "表面外胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "somatic mesoderm",
+    "trans": [
+      "体壁中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "splanchnic mesoderm",
+    "trans": [
+      "脏壁中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oropharyngeal membrane",
+    "trans": [
+      "口咽膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cloacal membrane",
+    "trans": [
+      "泄殖腔膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pharyngeal membrane",
+    "trans": [
+      "咽膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "frontonasal prominence",
+    "trans": [
+      "额鼻突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "maxillary prominence",
+    "trans": [
+      "上颌突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mandibular prominence",
+    "trans": [
+      "下颌突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "medial nasal prominence",
+    "trans": [
+      "内侧鼻突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lateral nasal prominence",
+    "trans": [
+      "外侧鼻突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intermaxillary segment",
+    "trans": [
+      "颌间段"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary palate",
+    "trans": [
+      "初级腭"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secondary palate",
+    "trans": [
+      "次级腭"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "palatal shelf",
+    "trans": [
+      "腭突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cleft palate",
+    "trans": [
+      "腭裂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "otic vesicle",
+    "trans": [
+      "耳泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "optic cup",
+    "trans": [
+      "视杯"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lens vesicle",
+    "trans": [
+      "晶状体泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "septum secundum",
+    "trans": [
+      "第二隔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "truncus arteriosus",
+    "trans": [
+      "动脉干"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bulbus cordis",
+    "trans": [
+      "心球"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "atrioventricular canal",
+    "trans": [
+      "房室管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "vitelline vein",
+    "trans": [
+      "卵黄静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cardinal vein",
+    "trans": [
+      "主静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "duodenal recanalization",
+    "trans": [
+      "十二指肠再通"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Meckel diverticulum",
+    "trans": [
+      "麦克尔憩室",
+      "回肠憩室"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "dorsal pancreatic bud",
+    "trans": [
+      "背侧胰芽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ventral pancreatic bud",
+    "trans": [
+      "腹侧胰芽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "urogenital sinus",
+    "trans": [
+      "尿生殖窦"
+    ],
+    "usphone": "",
+    "ukphone": ""
   }
 ]

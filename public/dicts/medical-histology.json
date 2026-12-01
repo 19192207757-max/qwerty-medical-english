@@ -806,5 +806,486 @@
     ],
     "usphone": "",
     "ukphone": ""
+  },
+  {
+    "name": "brush border",
+    "trans": [
+      "刷状缘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stereocilium",
+    "trans": [
+      "静纤毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "keratinized epithelium",
+    "trans": [
+      "角化上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stratum basale",
+    "trans": [
+      "基底层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stratum spinosum",
+    "trans": [
+      "棘层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stratum granulosum",
+    "trans": [
+      "颗粒层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stratum corneum",
+    "trans": [
+      "角质层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "keratinocyte",
+    "trans": [
+      "角质形成细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "melanocyte",
+    "trans": [
+      "黑素细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sebaceous gland",
+    "trans": [
+      "皮脂腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "eccrine sweat gland",
+    "trans": [
+      "小汗腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hair follicle",
+    "trans": [
+      "毛囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "reticular connective tissue",
+    "trans": [
+      "网状结缔组织"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "plasma membrane",
+    "trans": [
+      "质膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "rough endoplasmic reticulum",
+    "trans": [
+      "粗面内质网"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Golgi apparatus",
+    "trans": [
+      "高尔基复合体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lysosome",
+    "trans": [
+      "溶酶体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mitochondrion",
+    "trans": [
+      "线粒体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "terminal web",
+    "trans": [
+      "终末网"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "myoepithelial cell",
+    "trans": [
+      "肌上皮细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "salivary gland",
+    "trans": [
+      "唾液腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intercalated duct",
+    "trans": [
+      "闰管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "striated duct",
+    "trans": [
+      "纹状管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "esophageal gland",
+    "trans": [
+      "食管腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "muscularis mucosae",
+    "trans": [
+      "黏膜肌层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "submucosa",
+    "trans": [
+      "黏膜下层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "muscularis externa",
+    "trans": [
+      "外肌层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adventitia",
+    "trans": [
+      "外膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "duodenal gland",
+    "trans": [
+      "十二指肠腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Peyer patch",
+    "trans": [
+      "集合淋巴小结"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "enterocyte",
+    "trans": [
+      "肠吸收细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "enteroendocrine cell",
+    "trans": [
+      "肠内分泌细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hepatic sinusoid",
+    "trans": [
+      "肝血窦"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "central vein",
+    "trans": [
+      "肝小叶中央静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "perisinusoidal space",
+    "trans": [
+      "窦周隙",
+      "迪塞隙"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hepatic stellate cell",
+    "trans": [
+      "肝星形细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "centroacinar cell",
+    "trans": [
+      "泡心细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "zymogen granule",
+    "trans": [
+      "酶原颗粒"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "terminal bronchiole",
+    "trans": [
+      "终末细支气管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "respiratory bronchiole",
+    "trans": [
+      "呼吸性细支气管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "alveolar duct",
+    "trans": [
+      "肺泡管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "alveolar sac",
+    "trans": [
+      "肺泡囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "blood-air barrier",
+    "trans": [
+      "气血屏障"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lamellar body",
+    "trans": [
+      "板层小体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glomerulus",
+    "trans": [
+      "肾小球"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glomerular basement membrane",
+    "trans": [
+      "肾小球基膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pedicel",
+    "trans": [
+      "足细胞足突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "filtration slit",
+    "trans": [
+      "滤过裂隙"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "slit diaphragm",
+    "trans": [
+      "裂孔膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mesangial cell",
+    "trans": [
+      "系膜细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "macula densa",
+    "trans": [
+      "致密斑"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "collecting duct",
+    "trans": [
+      "集合管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "loop of Henle",
+    "trans": [
+      "髓袢"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thymic cortex",
+    "trans": [
+      "胸腺皮质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thymic medulla",
+    "trans": [
+      "胸腺髓质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "high endothelial venule",
+    "trans": [
+      "高内皮微静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "subcapsular sinus",
+    "trans": [
+      "被膜下窦"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thyroid follicle",
+    "trans": [
+      "甲状腺滤泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "parafollicular cell",
+    "trans": [
+      "滤泡旁细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "zona fasciculata",
+    "trans": [
+      "肾上腺皮质束状带"
+    ],
+    "usphone": "",
+    "ukphone": ""
   }
 ]

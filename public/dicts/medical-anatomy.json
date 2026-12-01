@@ -800,5 +800,485 @@
     ],
     "usphone": "",
     "ukphone": ""
+  },
+  {
+    "name": "acromion",
+    "trans": [
+      "肩峰"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "coracoid process",
+    "trans": [
+      "喙突"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glenoid cavity",
+    "trans": [
+      "关节盂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "supraspinatus",
+    "trans": [
+      "冈上肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "infraspinatus",
+    "trans": [
+      "冈下肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "teres minor",
+    "trans": [
+      "小圆肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "subscapularis",
+    "trans": [
+      "肩胛下肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "axillary artery",
+    "trans": [
+      "腋动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "axillary nerve",
+    "trans": [
+      "腋神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "long thoracic nerve",
+    "trans": [
+      "胸长神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "radial nerve",
+    "trans": [
+      "桡神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "median nerve",
+    "trans": [
+      "正中神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ulnar nerve",
+    "trans": [
+      "尺神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "musculocutaneous nerve",
+    "trans": [
+      "肌皮神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cubital fossa",
+    "trans": [
+      "肘窝"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cephalic vein",
+    "trans": [
+      "头静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "basilic vein",
+    "trans": [
+      "贵要静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "median cubital vein",
+    "trans": [
+      "肘正中静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "carpal tunnel",
+    "trans": [
+      "腕管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "flexor retinaculum",
+    "trans": [
+      "屈肌支持带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "inguinal ligament",
+    "trans": [
+      "腹股沟韧带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "femoral triangle",
+    "trans": [
+      "股三角"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "femoral sheath",
+    "trans": [
+      "股鞘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "femoral canal",
+    "trans": [
+      "股管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "femoral nerve",
+    "trans": [
+      "股神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adductor canal",
+    "trans": [
+      "收肌管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adductor hiatus",
+    "trans": [
+      "收肌腱裂孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "popliteal fossa",
+    "trans": [
+      "腘窝"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "common fibular nerve",
+    "trans": [
+      "腓总神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tibial nerve",
+    "trans": [
+      "胫神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "great saphenous vein",
+    "trans": [
+      "大隐静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "small saphenous vein",
+    "trans": [
+      "小隐静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anterior cruciate ligament",
+    "trans": [
+      "前交叉韧带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "posterior cruciate ligament",
+    "trans": [
+      "后交叉韧带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sternal angle",
+    "trans": [
+      "胸骨角"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "costal groove",
+    "trans": [
+      "肋沟"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "costodiaphragmatic recess",
+    "trans": [
+      "肋膈隐窝"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bronchopulmonary segment",
+    "trans": [
+      "支气管肺段"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phrenic nerve",
+    "trans": [
+      "膈神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "azygos vein",
+    "trans": [
+      "奇静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "coronary sinus",
+    "trans": [
+      "冠状窦"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interventricular septum",
+    "trans": [
+      "室间隔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chordae tendineae",
+    "trans": [
+      "腱索"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "papillary muscle",
+    "trans": [
+      "乳头肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transverse pericardial sinus",
+    "trans": [
+      "心包横窦"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lesser omentum",
+    "trans": [
+      "小网膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "omental bursa",
+    "trans": [
+      "网膜囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "omental foramen",
+    "trans": [
+      "网膜孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hepatoduodenal ligament",
+    "trans": [
+      "肝十二指肠韧带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "proper hepatic artery",
+    "trans": [
+      "肝固有动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "superior mesenteric vein",
+    "trans": [
+      "肠系膜上静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "splenic vein",
+    "trans": [
+      "脾静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "greater sciatic foramen",
+    "trans": [
+      "坐骨大孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lesser sciatic foramen",
+    "trans": [
+      "坐骨小孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ischial spine",
+    "trans": [
+      "坐骨棘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pudendal nerve",
+    "trans": [
+      "阴部神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "levator ani",
+    "trans": [
+      "肛提肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pectinate line",
+    "trans": [
+      "齿状线"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bladder trigone",
+    "trans": [
+      "膀胱三角"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "renal hilum",
+    "trans": [
+      "肾门"
+    ],
+    "usphone": "",
+    "ukphone": ""
   }
 ]

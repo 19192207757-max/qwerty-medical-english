@@ -801,5 +801,486 @@
     ],
     "usphone": "",
     "ukphone": ""
+  },
+  {
+    "name": "hydrophobic interaction",
+    "trans": [
+      "疏水相互作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chaperone",
+    "trans": [
+      "分子伴侣"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "proteasome",
+    "trans": [
+      "蛋白酶体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ubiquitin",
+    "trans": [
+      "泛素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "enzyme kinetics",
+    "trans": [
+      "酶动力学"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "uncompetitive inhibition",
+    "trans": [
+      "反竞争性抑制"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mixed inhibition",
+    "trans": [
+      "混合型抑制"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transition state",
+    "trans": [
+      "过渡态"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "catalytic efficiency",
+    "trans": [
+      "催化效率"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Hill coefficient",
+    "trans": [
+      "希尔系数"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oxygen dissociation curve",
+    "trans": [
+      "氧解离曲线"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Bohr effect",
+    "trans": [
+      "玻尔效应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "reduced glutathione",
+    "trans": [
+      "还原型谷胱甘肽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glucose 6-phosphate",
+    "trans": [
+      "葡萄糖-6-磷酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phosphofructokinase-2",
+    "trans": [
+      "磷酸果糖激酶-2"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phosphoenolpyruvate",
+    "trans": [
+      "磷酸烯醇式丙酮酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pyruvate dehydrogenase complex",
+    "trans": [
+      "丙酮酸脱氢酶复合体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lactate dehydrogenase",
+    "trans": [
+      "乳酸脱氢酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glucose 6-phosphatase",
+    "trans": [
+      "葡萄糖-6-磷酸酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pyruvate carboxylase",
+    "trans": [
+      "丙酮酸羧化酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "malate-aspartate shuttle",
+    "trans": [
+      "苹果酸-天冬氨酸穿梭"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycerol phosphate shuttle",
+    "trans": [
+      "甘油磷酸穿梭"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Cori cycle",
+    "trans": [
+      "科里循环",
+      "乳酸循环"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "UDP-glucose",
+    "trans": [
+      "尿苷二磷酸葡萄糖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycogen branching enzyme",
+    "trans": [
+      "糖原分支酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycogen debranching enzyme",
+    "trans": [
+      "糖原脱支酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glucose 6-phosphate dehydrogenase",
+    "trans": [
+      "葡萄糖-6-磷酸脱氢酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transketolase",
+    "trans": [
+      "转酮醇酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transaldolase",
+    "trans": [
+      "转醛醇酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ribose 5-phosphate",
+    "trans": [
+      "核糖-5-磷酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "isocitrate dehydrogenase",
+    "trans": [
+      "异柠檬酸脱氢酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oxaloacetate",
+    "trans": [
+      "草酰乙酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ubiquinone",
+    "trans": [
+      "泛醌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cytochrome c",
+    "trans": [
+      "细胞色素 c"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "proton motive force",
+    "trans": [
+      "质子驱动力"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "uncoupling protein",
+    "trans": [
+      "解偶联蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acetyl-CoA carboxylase",
+    "trans": [
+      "乙酰辅酶 A 羧化酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "malonyl-CoA",
+    "trans": [
+      "丙二酰辅酶 A"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acyl carrier protein",
+    "trans": [
+      "酰基载体蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lipoprotein lipase",
+    "trans": [
+      "脂蛋白脂肪酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hormone-sensitive lipase",
+    "trans": [
+      "激素敏感性脂肪酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "apolipoprotein",
+    "trans": [
+      "载脂蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "low-density lipoprotein",
+    "trans": [
+      "低密度脂蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "high-density lipoprotein",
+    "trans": [
+      "高密度脂蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acetoacetate",
+    "trans": [
+      "乙酰乙酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "beta-hydroxybutyrate",
+    "trans": [
+      "β-羟丁酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "carbamoyl phosphate",
+    "trans": [
+      "氨甲酰磷酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ornithine transcarbamylase",
+    "trans": [
+      "鸟氨酸氨甲酰转移酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "citrulline",
+    "trans": [
+      "瓜氨酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "argininosuccinate",
+    "trans": [
+      "精氨酸代琥珀酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glutamate dehydrogenase",
+    "trans": [
+      "谷氨酸脱氢酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tetrahydrofolate",
+    "trans": [
+      "四氢叶酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "salvage pathway",
+    "trans": [
+      "补救合成途径"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ribonucleotide reductase",
+    "trans": [
+      "核糖核苷酸还原酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thymidylate synthase",
+    "trans": [
+      "胸苷酸合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "helicase",
+    "trans": [
+      "解旋酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primase",
+    "trans": [
+      "引物酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "topoisomerase",
+    "trans": [
+      "拓扑异构酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "polyadenylation",
+    "trans": [
+      "多聚腺苷酸化"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spliceosome",
+    "trans": [
+      "剪接体"
+    ],
+    "usphone": "",
+    "ukphone": ""
   }
 ]
