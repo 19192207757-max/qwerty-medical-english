@@ -3,7 +3,7 @@
 [打开医学英语练习](https://19192207757-max.github.io/qwerty-medical-english/) ·
 [打开医学课程复习室](https://19192207757-max.github.io/histology-embryology-review/review/)
 
-医学英语版从 [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner/tree/06dcad0) 改编，沿用 [GPL-3.0](LICENSE)。组织学、胚胎学、解剖学、生物化学、医学免疫学各 100 个双语术语，每科 5 章，每章 20 词。默认进入组织学，顶部可切换学科。通用词库可从「全部词库」进入。
+医学英语版从 [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner/tree/06dcad0) 改编，沿用 [GPL-3.0](LICENSE)。组织学、胚胎学、解剖学、生物化学、医学免疫学各 160 个双语术语，每科 8 章，每章 20 词。默认进入组织学，顶部可切换学科。通用词库可从「全部词库」进入。
 
 在电脑浏览器用实体键盘练习。输入多词术语时，在 `␣` 处按空格。练习区的发音按钮可重播，顶部控制区可切换美音、英音和默写。上游在线发音出错时，英语词条会使用浏览器提供的英语语音。练习记录保存在当前浏览器，可在设置中导入和导出。
 
