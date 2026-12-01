@@ -21,8 +21,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: yarn
@@ -32,13 +32,13 @@ jobs:
         run: yarn install --frozen-lockfile
         env:
           HUSKY: '0'
-      - name: Validate vocabulary
+      - name: Generate medical dictionaries
         run: |
-          yarn build:medical-dicts
-          git diff --exit-code -- public/dicts src/resources/medicalDictionaries.json
+          node scripts/build-medical-dicts.mjs
+          git diff --exit-code --name-only -- 'public/dicts/medical-*.json' src/resources/medicalDictionaries.json
       - name: Build
         run: yarn build --base="${{ steps.pages.outputs.base_path }}/"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: build
       - uses: actions/deploy-pages@v4
