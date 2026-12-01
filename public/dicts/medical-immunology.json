@@ -1,0 +1,805 @@
+[
+  {
+    "name": "immunology",
+    "trans": [
+      "免疫学"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "innate immunity",
+    "trans": [
+      "固有免疫",
+      "先天免疫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adaptive immunity",
+    "trans": [
+      "适应性免疫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "humoral immunity",
+    "trans": [
+      "体液免疫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cell-mediated immunity",
+    "trans": [
+      "细胞介导的免疫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antigen",
+    "trans": [
+      "抗原"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunogen",
+    "trans": [
+      "免疫原"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antigenicity",
+    "trans": [
+      "抗原性"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunogenicity",
+    "trans": [
+      "免疫原性"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hapten",
+    "trans": [
+      "半抗原"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "epitope",
+    "trans": [
+      "表位",
+      "抗原决定簇"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "paratope",
+    "trans": [
+      "抗原结合位点"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antibody",
+    "trans": [
+      "抗体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunoglobulin",
+    "trans": [
+      "免疫球蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "heavy chain",
+    "trans": [
+      "重链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "light chain",
+    "trans": [
+      "轻链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "variable region",
+    "trans": [
+      "可变区"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "constant region",
+    "trans": [
+      "恒定区"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "complementarity determining region",
+    "trans": [
+      "互补决定区"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secretory IgA",
+    "trans": [
+      "分泌型 IgA"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "affinity",
+    "trans": [
+      "亲和力"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "avidity",
+    "trans": [
+      "总亲合力"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neutralization",
+    "trans": [
+      "中和作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "opsonization",
+    "trans": [
+      "调理作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "complement",
+    "trans": [
+      "补体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "classical pathway",
+    "trans": [
+      "经典途径"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lectin pathway",
+    "trans": [
+      "凝集素途径"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "alternative pathway",
+    "trans": [
+      "旁路途径",
+      "替代途径"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "membrane attack complex",
+    "trans": [
+      "膜攻击复合物"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anaphylatoxin",
+    "trans": [
+      "过敏毒素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phagocytosis",
+    "trans": [
+      "吞噬作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "macrophage",
+    "trans": [
+      "巨噬细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "dendritic cell",
+    "trans": [
+      "树突状细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "natural killer cell",
+    "trans": [
+      "自然杀伤细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pattern recognition receptor",
+    "trans": [
+      "模式识别受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Toll-like receptor",
+    "trans": [
+      "Toll 样受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "inflammasome",
+    "trans": [
+      "炎症小体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cytokine",
+    "trans": [
+      "细胞因子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chemokine",
+    "trans": [
+      "趋化因子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interleukin",
+    "trans": [
+      "白细胞介素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "interferon",
+    "trans": [
+      "干扰素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tumor necrosis factor",
+    "trans": [
+      "肿瘤坏死因子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antigen processing",
+    "trans": [
+      "抗原加工"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antigen presentation",
+    "trans": [
+      "抗原呈递"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antigen-presenting cell",
+    "trans": [
+      "抗原呈递细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "major histocompatibility complex",
+    "trans": [
+      "主要组织相容性复合体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "human leukocyte antigen",
+    "trans": [
+      "人类白细胞抗原"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "MHC class I",
+    "trans": [
+      "MHC I 类分子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "MHC class II",
+    "trans": [
+      "MHC II 类分子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cross-presentation",
+    "trans": [
+      "交叉呈递"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "B cell receptor",
+    "trans": [
+      "B 细胞受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "T cell receptor",
+    "trans": [
+      "T 细胞受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD3 complex",
+    "trans": [
+      "CD3 复合物"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD4 coreceptor",
+    "trans": [
+      "CD4 共受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "CD8 coreceptor",
+    "trans": [
+      "CD8 共受体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "costimulation",
+    "trans": [
+      "共刺激"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "clonal selection",
+    "trans": [
+      "克隆选择"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "clonal expansion",
+    "trans": [
+      "克隆扩增"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "positive selection",
+    "trans": [
+      "阳性选择"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "negative selection",
+    "trans": [
+      "阴性选择"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "central tolerance",
+    "trans": [
+      "中枢耐受"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "peripheral tolerance",
+    "trans": [
+      "外周耐受"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anergy",
+    "trans": [
+      "无反应状态"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "clonal deletion",
+    "trans": [
+      "克隆删除"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "regulatory T cell",
+    "trans": [
+      "调节性 T 细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "helper T cell",
+    "trans": [
+      "辅助性 T 细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cytotoxic T lymphocyte",
+    "trans": [
+      "细胞毒性 T 淋巴细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "follicular helper T cell",
+    "trans": [
+      "滤泡辅助性 T 细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "plasma cell",
+    "trans": [
+      "浆细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "memory B cell",
+    "trans": [
+      "记忆 B 细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "memory T cell",
+    "trans": [
+      "记忆 T 细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "germinal center reaction",
+    "trans": [
+      "生发中心反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "somatic hypermutation",
+    "trans": [
+      "体细胞高频突变"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "affinity maturation",
+    "trans": [
+      "亲和力成熟"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "class switch recombination",
+    "trans": [
+      "类别转换重组"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary immune response",
+    "trans": [
+      "初次免疫应答"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secondary immune response",
+    "trans": [
+      "再次免疫应答"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunological memory",
+    "trans": [
+      "免疫记忆"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "perforin",
+    "trans": [
+      "穿孔素"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "granzyme",
+    "trans": [
+      "颗粒酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "antibody-dependent cellular cytotoxicity",
+    "trans": [
+      "抗体依赖性细胞介导的细胞毒作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "active immunization",
+    "trans": [
+      "主动免疫接种"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "passive immunization",
+    "trans": [
+      "被动免疫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "vaccine",
+    "trans": [
+      "疫苗"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adjuvant",
+    "trans": [
+      "佐剂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hypersensitivity",
+    "trans": [
+      "超敏反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anaphylaxis",
+    "trans": [
+      "严重全身性过敏反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immune complex",
+    "trans": [
+      "免疫复合物"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "delayed-type hypersensitivity",
+    "trans": [
+      "迟发型超敏反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "autoimmunity",
+    "trans": [
+      "自身免疫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "autoantibody",
+    "trans": [
+      "自身抗体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunodeficiency",
+    "trans": [
+      "免疫缺陷"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transplant rejection",
+    "trans": [
+      "移植排斥反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "allograft",
+    "trans": [
+      "同种异体移植物"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "graft-versus-host disease",
+    "trans": [
+      "移植物抗宿主病"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immune checkpoint",
+    "trans": [
+      "免疫检查点"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "monoclonal antibody",
+    "trans": [
+      "单克隆抗体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "enzyme-linked immunosorbent assay",
+    "trans": [
+      "酶联免疫吸附试验"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "flow cytometry",
+    "trans": [
+      "流式细胞术"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "immunofluorescence",
+    "trans": [
+      "免疫荧光"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]

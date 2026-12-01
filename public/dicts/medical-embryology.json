@@ -1,0 +1,809 @@
+[
+  {
+    "name": "embryology",
+    "trans": [
+      "胚胎学"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "gametogenesis",
+    "trans": [
+      "配子发生"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spermatogenesis",
+    "trans": [
+      "精子发生"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oogenesis",
+    "trans": [
+      "卵子发生"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary oocyte",
+    "trans": [
+      "初级卵母细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "secondary oocyte",
+    "trans": [
+      "次级卵母细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "polar body",
+    "trans": [
+      "极体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "zona pellucida",
+    "trans": [
+      "透明带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "corona radiata",
+    "trans": [
+      "放射冠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "capacitation",
+    "trans": [
+      "获能"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acrosome reaction",
+    "trans": [
+      "顶体反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cortical reaction",
+    "trans": [
+      "皮质反应"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fertilization",
+    "trans": [
+      "受精"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pronucleus",
+    "trans": [
+      "原核"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "zygote",
+    "trans": [
+      "合子",
+      "受精卵"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cleavage",
+    "trans": [
+      "卵裂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "blastomere",
+    "trans": [
+      "卵裂球"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "compaction",
+    "trans": [
+      "致密化"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "morula",
+    "trans": [
+      "桑椹胚"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "blastocyst",
+    "trans": [
+      "胚泡",
+      "囊胚"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "blastocyst cavity",
+    "trans": [
+      "胚泡腔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "embryoblast",
+    "trans": [
+      "胚芽",
+      "内细胞团"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trophoblast",
+    "trans": [
+      "滋养层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "implantation",
+    "trans": [
+      "植入",
+      "着床"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "decidua",
+    "trans": [
+      "蜕膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cytotrophoblast",
+    "trans": [
+      "细胞滋养层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "syncytiotrophoblast",
+    "trans": [
+      "合体滋养层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bilaminar embryonic disc",
+    "trans": [
+      "二胚层胚盘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "epiblast",
+    "trans": [
+      "上胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hypoblast",
+    "trans": [
+      "下胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "amniotic cavity",
+    "trans": [
+      "羊膜腔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "yolk sac",
+    "trans": [
+      "卵黄囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "extraembryonic mesoderm",
+    "trans": [
+      "胚外中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chorionic cavity",
+    "trans": [
+      "绒毛膜腔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "connecting stalk",
+    "trans": [
+      "体蒂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primitive streak",
+    "trans": [
+      "原条"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primitive node",
+    "trans": [
+      "原结"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "gastrulation",
+    "trans": [
+      "原肠胚形成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trilaminar embryonic disc",
+    "trans": [
+      "三胚层胚盘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "germ layer",
+    "trans": [
+      "胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ectoderm",
+    "trans": [
+      "外胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mesoderm",
+    "trans": [
+      "中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "endoderm",
+    "trans": [
+      "内胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "notochord",
+    "trans": [
+      "脊索"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neural plate",
+    "trans": [
+      "神经板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neural groove",
+    "trans": [
+      "神经沟"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neural fold",
+    "trans": [
+      "神经褶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neural tube",
+    "trans": [
+      "神经管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neural crest",
+    "trans": [
+      "神经嵴"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neurulation",
+    "trans": [
+      "神经胚形成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neuropore",
+    "trans": [
+      "神经孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "paraxial mesoderm",
+    "trans": [
+      "轴旁中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intermediate mesoderm",
+    "trans": [
+      "中间中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lateral plate mesoderm",
+    "trans": [
+      "侧板中胚层"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "somite",
+    "trans": [
+      "体节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sclerotome",
+    "trans": [
+      "生骨节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "myotome",
+    "trans": [
+      "生肌节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "dermatome",
+    "trans": [
+      "生皮节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "embryonic folding",
+    "trans": [
+      "胚体折叠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intraembryonic coelom",
+    "trans": [
+      "胚内体腔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "foregut",
+    "trans": [
+      "前肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "midgut",
+    "trans": [
+      "中肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hindgut",
+    "trans": [
+      "后肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "allantois",
+    "trans": [
+      "尿囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "vitelline duct",
+    "trans": [
+      "卵黄管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chorionic villus",
+    "trans": [
+      "绒毛膜绒毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "placenta",
+    "trans": [
+      "胎盘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "placental barrier",
+    "trans": [
+      "胎盘屏障"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "umbilical cord",
+    "trans": [
+      "脐带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "umbilical vein",
+    "trans": [
+      "脐静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "umbilical artery",
+    "trans": [
+      "脐动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "amnion",
+    "trans": [
+      "羊膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "amniotic fluid",
+    "trans": [
+      "羊水"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "organogenesis",
+    "trans": [
+      "器官发生"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pharyngeal arch",
+    "trans": [
+      "咽弓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pharyngeal pouch",
+    "trans": [
+      "咽囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pharyngeal cleft",
+    "trans": [
+      "咽沟"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "limb bud",
+    "trans": [
+      "肢芽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "apical ectodermal ridge",
+    "trans": [
+      "顶端外胚层嵴"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "optic vesicle",
+    "trans": [
+      "视泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lens placode",
+    "trans": [
+      "晶状体板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "otic placode",
+    "trans": [
+      "耳板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "heart tube",
+    "trans": [
+      "心管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "endocardial cushion",
+    "trans": [
+      "心内膜垫"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "septum primum",
+    "trans": [
+      "第一房间隔",
+      "原发隔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "foramen ovale",
+    "trans": [
+      "卵圆孔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ductus arteriosus",
+    "trans": [
+      "动脉导管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ductus venosus",
+    "trans": [
+      "静脉导管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "physiological herniation",
+    "trans": [
+      "生理性脐疝"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cloaca",
+    "trans": [
+      "泄殖腔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "urorectal septum",
+    "trans": [
+      "尿直肠隔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pronephros",
+    "trans": [
+      "前肾"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mesonephros",
+    "trans": [
+      "中肾"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "metanephros",
+    "trans": [
+      "后肾"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ureteric bud",
+    "trans": [
+      "输尿管芽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "metanephric mesenchyme",
+    "trans": [
+      "后肾间充质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "paramesonephric duct",
+    "trans": [
+      "中肾旁管",
+      "苗勒管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mesonephric duct",
+    "trans": [
+      "中肾管",
+      "沃尔夫管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "teratogen",
+    "trans": [
+      "致畸因子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "congenital anomaly",
+    "trans": [
+      "先天性异常"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]

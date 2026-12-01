@@ -1,0 +1,805 @@
+[
+  {
+    "name": "biochemistry",
+    "trans": [
+      "生物化学"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "amino acid",
+    "trans": [
+      "氨基酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "peptide bond",
+    "trans": [
+      "肽键"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "polypeptide",
+    "trans": [
+      "多肽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "disulfide bond",
+    "trans": [
+      "二硫键"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "alpha helix",
+    "trans": [
+      "α 螺旋"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "beta sheet",
+    "trans": [
+      "β 折叠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "primary structure",
+    "trans": [
+      "一级结构"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tertiary structure",
+    "trans": [
+      "三级结构"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "quaternary structure",
+    "trans": [
+      "四级结构"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "protein denaturation",
+    "trans": [
+      "蛋白质变性"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hemoglobin",
+    "trans": [
+      "血红蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "myoglobin",
+    "trans": [
+      "肌红蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "isoelectric point",
+    "trans": [
+      "等电点"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "zwitterion",
+    "trans": [
+      "两性离子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "enzyme",
+    "trans": [
+      "酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "substrate",
+    "trans": [
+      "底物"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "active site",
+    "trans": [
+      "活性部位",
+      "活性中心"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cofactor",
+    "trans": [
+      "辅因子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "coenzyme",
+    "trans": [
+      "辅酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "isoenzyme",
+    "trans": [
+      "同工酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "zymogen",
+    "trans": [
+      "酶原"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "allosteric regulation",
+    "trans": [
+      "变构调节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "competitive inhibition",
+    "trans": [
+      "竞争性抑制"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "noncompetitive inhibition",
+    "trans": [
+      "非竞争性抑制"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Michaelis constant",
+    "trans": [
+      "米氏常数"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "turnover number",
+    "trans": [
+      "转换数"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "feedback inhibition",
+    "trans": [
+      "反馈抑制"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "monosaccharide",
+    "trans": [
+      "单糖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycosidic bond",
+    "trans": [
+      "糖苷键"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycogen",
+    "trans": [
+      "糖原"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycolysis",
+    "trans": [
+      "糖酵解"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glucose",
+    "trans": [
+      "葡萄糖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fructose",
+    "trans": [
+      "果糖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hexokinase",
+    "trans": [
+      "己糖激酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glucokinase",
+    "trans": [
+      "葡萄糖激酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phosphofructokinase",
+    "trans": [
+      "磷酸果糖激酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pyruvate kinase",
+    "trans": [
+      "丙酮酸激酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pyruvate",
+    "trans": [
+      "丙酮酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lactate",
+    "trans": [
+      "乳酸盐",
+      "乳酸根"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "gluconeogenesis",
+    "trans": [
+      "糖异生"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycogen synthase",
+    "trans": [
+      "糖原合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glycogen phosphorylase",
+    "trans": [
+      "糖原磷酸化酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pentose phosphate pathway",
+    "trans": [
+      "磷酸戊糖途径"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glucose transport",
+    "trans": [
+      "葡萄糖转运"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acetyl coenzyme A",
+    "trans": [
+      "乙酰辅酶 A"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "citrate synthase",
+    "trans": [
+      "柠檬酸合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "citric acid cycle",
+    "trans": [
+      "柠檬酸循环",
+      "三羧酸循环"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "succinate dehydrogenase",
+    "trans": [
+      "琥珀酸脱氢酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "electron transport chain",
+    "trans": [
+      "电子传递链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oxidative phosphorylation",
+    "trans": [
+      "氧化磷酸化"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "substrate level phosphorylation",
+    "trans": [
+      "底物水平磷酸化"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "proton gradient",
+    "trans": [
+      "质子梯度"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ATP synthase",
+    "trans": [
+      "ATP 合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "reactive oxygen species",
+    "trans": [
+      "活性氧"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glutathione",
+    "trans": [
+      "谷胱甘肽"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fatty acid",
+    "trans": [
+      "脂肪酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "triacylglycerol",
+    "trans": [
+      "三酰甘油"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phospholipid",
+    "trans": [
+      "磷脂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sphingolipid",
+    "trans": [
+      "鞘脂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cholesterol",
+    "trans": [
+      "胆固醇"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lipoprotein",
+    "trans": [
+      "脂蛋白"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chylomicron",
+    "trans": [
+      "乳糜微粒"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "beta oxidation",
+    "trans": [
+      "β 氧化"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "carnitine shuttle",
+    "trans": [
+      "肉碱穿梭"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fatty acid synthase",
+    "trans": [
+      "脂肪酸合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ketone body",
+    "trans": [
+      "酮体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ketogenesis",
+    "trans": [
+      "酮体生成"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bile acid",
+    "trans": [
+      "胆汁酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transamination",
+    "trans": [
+      "转氨作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "oxidative deamination",
+    "trans": [
+      "氧化脱氨作用"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "urea cycle",
+    "trans": [
+      "尿素循环"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ornithine",
+    "trans": [
+      "鸟氨酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "glutamine",
+    "trans": [
+      "谷氨酰胺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "one-carbon metabolism",
+    "trans": [
+      "一碳单位代谢"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "purine",
+    "trans": [
+      "嘌呤"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pyrimidine",
+    "trans": [
+      "嘧啶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "nucleoside",
+    "trans": [
+      "核苷"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "nucleotide",
+    "trans": [
+      "核苷酸"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "phosphodiester bond",
+    "trans": [
+      "磷酸二酯键"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "base pairing",
+    "trans": [
+      "碱基配对"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "DNA replication",
+    "trans": [
+      "DNA 复制"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "DNA polymerase",
+    "trans": [
+      "DNA 聚合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "leading strand",
+    "trans": [
+      "前导链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lagging strand",
+    "trans": [
+      "后随链"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Okazaki fragment",
+    "trans": [
+      "冈崎片段"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "DNA ligase",
+    "trans": [
+      "DNA 连接酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transcription",
+    "trans": [
+      "转录"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "RNA polymerase",
+    "trans": [
+      "RNA 聚合酶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "promoter",
+    "trans": [
+      "启动子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intron",
+    "trans": [
+      "内含子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "exon",
+    "trans": [
+      "外显子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "RNA splicing",
+    "trans": [
+      "RNA 剪接"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "messenger RNA",
+    "trans": [
+      "信使 RNA"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transfer RNA",
+    "trans": [
+      "转运 RNA"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ribosome",
+    "trans": [
+      "核糖体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "codon",
+    "trans": [
+      "密码子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anticodon",
+    "trans": [
+      "反密码子"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "translation",
+    "trans": [
+      "翻译"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "post-translational modification",
+    "trans": [
+      "翻译后修饰"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]

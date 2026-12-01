@@ -1,28 +1,45 @@
-name: Deployment to GitHub Pages
+name: Deploy medical English to GitHub Pages
+
 on:
   push:
-    branches:
-      - master
-env:
-  REACT_APP_DEPLOY_ENV: pages
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        node-version: [20]
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v3
-      - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: ${{ matrix.node-version }}
-      - name: Install Packages
-        run: yarn
-      - name: Build page
-        run: yarn build
-      - name: Deploy to gh-pages
-        uses: peaceiris/actions-gh-pages@v3
+          node-version: 22
+          cache: yarn
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+        env:
+          HUSKY: '0'
+      - name: Validate vocabulary
+        run: |
+          yarn build:medical-dicts
+          git diff --exit-code -- public/dicts src/resources/medicalDictionaries.json
+      - name: Build
+        run: yarn build --base="${{ steps.pages.outputs.base_path }}/"
+      - uses: actions/upload-pages-artifact@v3
         with:
-          deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY }}
-          publish_dir: ./build
+          path: build
+      - uses: actions/deploy-pages@v4
+        id: deployment

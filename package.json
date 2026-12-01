@@ -60,7 +60,8 @@
   "scripts": {
     "dev": "vite",
     "start": "vite",
-    "build": "cross-env CI=false vite build --base=./",
+    "build": "vite build",
+    "build:medical-dicts": "node scripts/build-medical-dicts.mjs",
     "test": "echo \"No tests\"",
     "test:e2e": "playwright test",
     "test:e2e:mainline": "playwright test -c playwright.mainline.config.ts",

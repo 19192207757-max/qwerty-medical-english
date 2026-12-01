@@ -12,8 +12,6 @@ export type WordState = {
   hasMadeInputWrong: boolean
   // 用户输入错误的次数
   wrongCount: number
-  startTime: string
-  endTime: string
   inputCount: number
   correctCount: number
   letterTimeArray: number[]
@@ -30,8 +28,6 @@ export const initialWordState: WordState = {
   hasWrong: false,
   hasMadeInputWrong: false,
   wrongCount: 0,
-  startTime: '',
-  endTime: '',
   inputCount: 0,
   correctCount: 0,
   letterTimeArray: [],

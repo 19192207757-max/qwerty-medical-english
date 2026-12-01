@@ -32,10 +32,11 @@ export type UseSpeechResult = {
  * @throws {Error} If browser not support SpeechSynthesis API.
  * @see {@link https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API}
  */
-export default function useSpeech(text: string, option?: Partial<SpeechSynthesisUtterance>): UseSpeechResult {
+export default function useSpeech(text: string, option?: Partial<SpeechSynthesisUtterance>, loop = false): UseSpeechResult {
   const [speaking, setSpeaking] = useState(false)
   const sessionRef = useRef(0)
   const restartTimerRef = useRef<number | null>(null)
+  const ownsSpeechRef = useRef(false)
 
   const invalidate = useCallback((synth: SpeechSynthesis | undefined) => {
     if (restartTimerRef.current !== null) {
@@ -43,7 +44,10 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
       restartTimerRef.current = null
     }
     sessionRef.current += 1
-    synth?.cancel()
+    if (ownsSpeechRef.current) {
+      ownsSpeechRef.current = false
+      synth?.cancel()
+    }
   }, [])
 
   useEffect(() => {
@@ -75,16 +79,28 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
             utterance.lang = 'zh-CN'
             const voice = chineseVoice(synth)
             if (voice) utterance.voice = voice
+          } else if (utterance.lang && !utterance.voice) {
+            const voices = synth.getVoices()
+            const voice =
+              voices.find((item) => item.lang === utterance.lang && item.localService) ??
+              voices.find((item) => item.lang === utterance.lang)
+            if (voice) utterance.voice = voice
           }
 
           // end/error from a cancelled utterance belong to an older session.
           const stop = () => {
             if (sessionRef.current !== session) return
+            ownsSpeechRef.current = false
             setSpeaking(false)
           }
-          utterance.addEventListener('end', stop)
+          utterance.addEventListener('end', () => {
+            if (sessionRef.current !== session) return
+            if (loop) speakNow()
+            else stop()
+          })
           utterance.addEventListener('error', stop)
 
+          ownsSpeechRef.current = true
           setSpeaking(true)
           synth.speak(utterance)
         }
@@ -110,7 +126,8 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
       if (abort && (synth.speaking || synth.pending)) {
         // cancel() does not emit end. Some browsers also drop a speak()
         // issued in the same turn, so restart on the next turn.
-        invalidate(synth)
+        invalidate(undefined)
+        synth.cancel()
         setSpeaking(true)
         restartTimerRef.current = window.setTimeout(() => {
           restartTimerRef.current = null
@@ -121,7 +138,7 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
 
       start()
     },
-    [invalidate, option, text],
+    [invalidate, loop, option, text],
   )
 
   const cancel = useCallback(() => {

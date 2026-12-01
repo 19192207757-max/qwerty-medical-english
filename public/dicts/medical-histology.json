@@ -1,0 +1,810 @@
+[
+  {
+    "name": "histology",
+    "trans": [
+      "组织学"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "epithelium",
+    "trans": [
+      "上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "connective tissue",
+    "trans": [
+      "结缔组织"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "muscle tissue",
+    "trans": [
+      "肌组织"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "nervous tissue",
+    "trans": [
+      "神经组织"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cell polarity",
+    "trans": [
+      "细胞极性"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "apical surface",
+    "trans": [
+      "顶端面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "basal surface",
+    "trans": [
+      "基底面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "basement membrane",
+    "trans": [
+      "基膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "basal lamina",
+    "trans": [
+      "基板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "simple squamous epithelium",
+    "trans": [
+      "单层扁平上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "simple cuboidal epithelium",
+    "trans": [
+      "单层立方上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "simple columnar epithelium",
+    "trans": [
+      "单层柱状上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pseudostratified ciliated columnar epithelium",
+    "trans": [
+      "假复层纤毛柱状上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "stratified squamous epithelium",
+    "trans": [
+      "复层扁平上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "urothelium",
+    "trans": [
+      "尿路上皮",
+      "变移上皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "endothelium",
+    "trans": [
+      "内皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mesothelium",
+    "trans": [
+      "间皮"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "microvillus",
+    "trans": [
+      "微绒毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cilium",
+    "trans": [
+      "纤毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "goblet cell",
+    "trans": [
+      "杯状细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "exocrine gland",
+    "trans": [
+      "外分泌腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "endocrine gland",
+    "trans": [
+      "内分泌腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acinar cell",
+    "trans": [
+      "腺泡细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "serous acinus",
+    "trans": [
+      "浆液性腺泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mucous acinus",
+    "trans": [
+      "黏液性腺泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tight junction",
+    "trans": [
+      "紧密连接"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "desmosome",
+    "trans": [
+      "桥粒"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "gap junction",
+    "trans": [
+      "缝隙连接"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hemidesmosome",
+    "trans": [
+      "半桥粒"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "extracellular matrix",
+    "trans": [
+      "细胞外基质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ground substance",
+    "trans": [
+      "基质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fibroblast",
+    "trans": [
+      "成纤维细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "collagen fiber",
+    "trans": [
+      "胶原纤维"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "elastic fiber",
+    "trans": [
+      "弹性纤维"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "reticular fiber",
+    "trans": [
+      "网状纤维"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "loose connective tissue",
+    "trans": [
+      "疏松结缔组织"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "dense connective tissue",
+    "trans": [
+      "致密结缔组织"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adipocyte",
+    "trans": [
+      "脂肪细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mast cell",
+    "trans": [
+      "肥大细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hyaline cartilage",
+    "trans": [
+      "透明软骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "elastic cartilage",
+    "trans": [
+      "弹性软骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fibrocartilage",
+    "trans": [
+      "纤维软骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chondrocyte",
+    "trans": [
+      "软骨细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "perichondrium",
+    "trans": [
+      "软骨膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lacuna",
+    "trans": [
+      "陷窝"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "osteoblast",
+    "trans": [
+      "成骨细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "osteocyte",
+    "trans": [
+      "骨细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "osteoclast",
+    "trans": [
+      "破骨细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "osteon",
+    "trans": [
+      "骨单位",
+      "哈弗斯系统"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "osseous lamella",
+    "trans": [
+      "骨板"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "periosteum",
+    "trans": [
+      "骨膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "compact bone",
+    "trans": [
+      "密质骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trabecular bone",
+    "trans": [
+      "骨小梁构成的松质骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "erythrocyte",
+    "trans": [
+      "红细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neutrophil",
+    "trans": [
+      "中性粒细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "eosinophil",
+    "trans": [
+      "嗜酸性粒细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "basophil",
+    "trans": [
+      "嗜碱性粒细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "monocyte",
+    "trans": [
+      "单核细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "megakaryocyte",
+    "trans": [
+      "巨核细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "skeletal muscle fiber",
+    "trans": [
+      "骨骼肌纤维"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sarcomere",
+    "trans": [
+      "肌节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "myofibril",
+    "trans": [
+      "肌原纤维"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intercalated disc",
+    "trans": [
+      "闰盘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "smooth muscle cell",
+    "trans": [
+      "平滑肌细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neuron",
+    "trans": [
+      "神经元"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "neuroglia",
+    "trans": [
+      "神经胶质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "myelin sheath",
+    "trans": [
+      "髓鞘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "synapse",
+    "trans": [
+      "突触"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Schwann cell",
+    "trans": [
+      "施万细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "elastic artery",
+    "trans": [
+      "弹性动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "muscular artery",
+    "trans": [
+      "肌性动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "capillary",
+    "trans": [
+      "毛细血管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sinusoid",
+    "trans": [
+      "血窦"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lymphoid follicle",
+    "trans": [
+      "淋巴小结",
+      "淋巴滤泡"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "germinal center",
+    "trans": [
+      "生发中心"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "white pulp",
+    "trans": [
+      "白髓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "red pulp",
+    "trans": [
+      "红髓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thymic corpuscle",
+    "trans": [
+      "胸腺小体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "splenic cord",
+    "trans": [
+      "脾索"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "gastric pit",
+    "trans": [
+      "胃小凹"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "parietal cell",
+    "trans": [
+      "壁细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "chief cell",
+    "trans": [
+      "主细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intestinal villus",
+    "trans": [
+      "肠绒毛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intestinal crypt",
+    "trans": [
+      "肠隐窝",
+      "肠腺"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Paneth cell",
+    "trans": [
+      "潘氏细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hepatic lobule",
+    "trans": [
+      "肝小叶"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hepatocyte",
+    "trans": [
+      "肝细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "Kupffer cell",
+    "trans": [
+      "库普弗细胞",
+      "肝巨噬细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "bile canaliculus",
+    "trans": [
+      "胆小管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "portal triad",
+    "trans": [
+      "肝门管区三联结构"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pancreatic islet",
+    "trans": [
+      "胰岛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "alveolar macrophage",
+    "trans": [
+      "肺泡巨噬细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "type I pneumocyte",
+    "trans": [
+      "I 型肺泡细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "type II pneumocyte",
+    "trans": [
+      "II 型肺泡细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "renal corpuscle",
+    "trans": [
+      "肾小体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "podocyte",
+    "trans": [
+      "足细胞"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "proximal convoluted tubule",
+    "trans": [
+      "近端小管曲部",
+      "近曲小管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "distal convoluted tubule",
+    "trans": [
+      "远端小管曲部",
+      "远曲小管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "juxtaglomerular apparatus",
+    "trans": [
+      "球旁器",
+      "近球小体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]

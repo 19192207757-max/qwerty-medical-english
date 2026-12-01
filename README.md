@@ -1,3 +1,23 @@
+# 医学英语练习 · Qwerty Learner
+
+[打开医学英语练习](https://19192207757-max.github.io/qwerty-medical-english/) ·
+[打开医学课程复习室](https://19192207757-max.github.io/histology-embryology-review/review/)
+
+医学英语版从 [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner/tree/06dcad0) 改编，沿用 [GPL-3.0](LICENSE)。组织学、胚胎学、解剖学、生物化学、医学免疫学各 100 个双语术语，每科 5 章，每章 20 词。默认进入组织学，顶部可切换学科。通用词库可从「全部词库」进入。
+
+在电脑浏览器用实体键盘练习。输入多词术语时，在 `␣` 处按空格。练习区的发音按钮可重播，顶部控制区可切换美音、英音和默写。上游在线发音出错时，英语词条会使用浏览器提供的英语语音。练习记录保存在当前浏览器，可在设置中导入和导出。
+
+医学词库编辑源为 [medical-english-vocabulary.tsv](docs/medical-english-vocabulary.tsv)。修改后运行 `yarn build:medical-dicts` 生成站点词库。这批术语独立选编，参考 [IFAA 人体形态学术语](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/)、[OpenStax 组织学](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review)、[IUPAC Gold Book](https://goldbook.iupac.org/terms/view/M03892) 和 [Janeway’s Immunobiology](https://www.ncbi.nlm.nih.gov/sites/books/NBK10757/)。
+
+使用 Yarn Classic 安装依赖并启动本地站点。
+
+```sh
+yarn install --frozen-lockfile
+yarn dev
+```
+
+GitHub Actions 在 `main` 更新后构建并部署 GitHub Pages。以下是上游项目说明。
+
 <div align=center>
 <img  src="src/assets/logo.svg"/>
 </div>

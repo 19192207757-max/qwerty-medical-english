@@ -1,0 +1,804 @@
+[
+  {
+    "name": "anatomy",
+    "trans": [
+      "解剖学"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "anatomical position",
+    "trans": [
+      "解剖学姿势"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "median plane",
+    "trans": [
+      "正中面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sagittal plane",
+    "trans": [
+      "矢状面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "coronal plane",
+    "trans": [
+      "冠状面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "transverse plane",
+    "trans": [
+      "横断面"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "medial",
+    "trans": [
+      "内侧的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "lateral",
+    "trans": [
+      "外侧的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "proximal",
+    "trans": [
+      "近端的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "distal",
+    "trans": [
+      "远端的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "superficial",
+    "trans": [
+      "浅表的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "deep",
+    "trans": [
+      "深部的"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "flexion",
+    "trans": [
+      "屈曲"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "extension",
+    "trans": [
+      "伸展"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "abduction",
+    "trans": [
+      "外展"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "adduction",
+    "trans": [
+      "内收"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pronation",
+    "trans": [
+      "旋前"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "supination",
+    "trans": [
+      "旋后"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "axial skeleton",
+    "trans": [
+      "中轴骨骼"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "appendicular skeleton",
+    "trans": [
+      "附肢骨骼",
+      "四肢骨骼"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "clavicle",
+    "trans": [
+      "锁骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "scapula",
+    "trans": [
+      "肩胛骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "humerus",
+    "trans": [
+      "肱骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "radius",
+    "trans": [
+      "桡骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ulna",
+    "trans": [
+      "尺骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "carpal bone",
+    "trans": [
+      "腕骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sternum",
+    "trans": [
+      "胸骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "rib",
+    "trans": [
+      "肋骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "vertebra",
+    "trans": [
+      "椎骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "intervertebral disc",
+    "trans": [
+      "椎间盘"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sacrum",
+    "trans": [
+      "骶骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ilium",
+    "trans": [
+      "髂骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ischium",
+    "trans": [
+      "坐骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pubis",
+    "trans": [
+      "耻骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "acetabulum",
+    "trans": [
+      "髋臼"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "femur",
+    "trans": [
+      "股骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "patella",
+    "trans": [
+      "髌骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tibia",
+    "trans": [
+      "胫骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fibula",
+    "trans": [
+      "腓骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "calcaneus",
+    "trans": [
+      "跟骨"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "synovial joint",
+    "trans": [
+      "滑膜关节"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "articular capsule",
+    "trans": [
+      "关节囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ligament",
+    "trans": [
+      "韧带"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tendon",
+    "trans": [
+      "肌腱"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "fascia",
+    "trans": [
+      "筋膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "rotator cuff",
+    "trans": [
+      "肩袖"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "deltoid muscle",
+    "trans": [
+      "三角肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "biceps brachii",
+    "trans": [
+      "肱二头肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "triceps brachii",
+    "trans": [
+      "肱三头肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "quadriceps femoris",
+    "trans": [
+      "股四头肌"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "diaphragm",
+    "trans": [
+      "膈"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mediastinum",
+    "trans": [
+      "纵隔"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pleura",
+    "trans": [
+      "胸膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "trachea",
+    "trans": [
+      "气管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "main bronchus",
+    "trans": [
+      "主支气管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hilum of lung",
+    "trans": [
+      "肺门"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pericardium",
+    "trans": [
+      "心包"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "right atrium",
+    "trans": [
+      "右心房"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "left ventricle",
+    "trans": [
+      "左心室"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mitral valve",
+    "trans": [
+      "二尖瓣"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "tricuspid valve",
+    "trans": [
+      "三尖瓣"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "aortic arch",
+    "trans": [
+      "主动脉弓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "coronary artery",
+    "trans": [
+      "冠状动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pulmonary trunk",
+    "trans": [
+      "肺动脉干"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "superior vena cava",
+    "trans": [
+      "上腔静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "inferior vena cava",
+    "trans": [
+      "下腔静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "hepatic portal vein",
+    "trans": [
+      "肝门静脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "abdominal aorta",
+    "trans": [
+      "腹主动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "celiac trunk",
+    "trans": [
+      "腹腔干"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "superior mesenteric artery",
+    "trans": [
+      "肠系膜上动脉"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "esophagus",
+    "trans": [
+      "食管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "duodenum",
+    "trans": [
+      "十二指肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "jejunum",
+    "trans": [
+      "空肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ileum",
+    "trans": [
+      "回肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cecum",
+    "trans": [
+      "盲肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "vermiform appendix",
+    "trans": [
+      "阑尾"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sigmoid colon",
+    "trans": [
+      "乙状结肠"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "gallbladder",
+    "trans": [
+      "胆囊"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "common bile duct",
+    "trans": [
+      "胆总管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "pancreas",
+    "trans": [
+      "胰"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spleen",
+    "trans": [
+      "脾"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "peritoneum",
+    "trans": [
+      "腹膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "mesentery",
+    "trans": [
+      "肠系膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "greater omentum",
+    "trans": [
+      "大网膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "renal pelvis",
+    "trans": [
+      "肾盂"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ureter",
+    "trans": [
+      "输尿管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "urinary bladder",
+    "trans": [
+      "膀胱"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "urethra",
+    "trans": [
+      "尿道"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "uterine tube",
+    "trans": [
+      "输卵管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "ductus deferens",
+    "trans": [
+      "输精管"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cerebral cortex",
+    "trans": [
+      "大脑皮质"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "corpus callosum",
+    "trans": [
+      "胼胝体"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "thalamus",
+    "trans": [
+      "丘脑"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "medulla oblongata",
+    "trans": [
+      "延髓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "cerebellum",
+    "trans": [
+      "小脑"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "spinal cord",
+    "trans": [
+      "脊髓"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "dura mater",
+    "trans": [
+      "硬脑膜",
+      "硬脊膜"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "brachial plexus",
+    "trans": [
+      "臂丛"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "vagus nerve",
+    "trans": [
+      "迷走神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  },
+  {
+    "name": "sciatic nerve",
+    "trans": [
+      "坐骨神经"
+    ],
+    "usphone": "",
+    "ukphone": ""
+  }
+]

@@ -1,13 +1,11 @@
+import useSpeech from './useSpeech'
 import { pronunciationConfigAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { addHowlListener } from '@/utils'
 import { romajiToHiragana } from '@/utils/kana'
-import noop from '@/utils/noop'
-import type { Howl } from 'howler'
+import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
-import { useEffect, useMemo, useState } from 'react'
-import useSound from 'use-sound'
-import type { HookOptions } from 'use-sound/dist/types'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
@@ -65,20 +63,43 @@ export default function usePronunciationSound(word: string, isLoop?: boolean) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const loop = useMemo(() => (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop), [isLoop, pronunciationConfig.isLoop])
   const [isPlaying, setIsPlaying] = useState(false)
-
-  const [play, { stop, sound }] = useSound(generateWordSoundSrc(word, pronunciationConfig.type), {
-    html5: true,
-    format: ['mp3'],
-    loop,
-    volume: pronunciationConfig.volume,
-    rate: pronunciationConfig.rate,
-  } as HookOptions)
+  const [failedUrl, setFailedUrl] = useState('')
+  const [activeAudio, setActiveAudio] = useState<{ url: string; sound: Howl }>()
+  const soundUrl = generateWordSoundSrc(word, pronunciationConfig.type)
+  const sound = activeAudio?.url === soundUrl ? activeAudio.sound : undefined
+  const { type, volume, rate } = pronunciationConfig
+  const useBrowserSpeech = failedUrl === soundUrl && (type === 'uk' || type === 'us') && 'speechSynthesis' in window
+  const speechOptions = useMemo(() => ({ lang: type === 'uk' ? 'en-GB' : 'en-US', rate, volume }), [rate, type, volume])
+  const { speak, cancel, speaking } = useSpeech(spokenWord(word.split('/')[0]), speechOptions, loop)
+  const play = useCallback(() => {
+    if (useBrowserSpeech) speak(true)
+    else sound?.play()
+  }, [sound, speak, useBrowserSpeech])
+  const stop = useCallback(() => {
+    sound?.stop()
+    cancel()
+  }, [cancel, sound])
 
   useEffect(() => {
-    if (!sound) return
-    sound.loop(loop)
-    return noop
-  }, [loop, sound])
+    if (!soundUrl) return
+    const audio = new Howl({
+      src: [soundUrl],
+      html5: true,
+      format: ['mp3'],
+      onload: () => setFailedUrl((failed) => (failed === soundUrl ? '' : failed)),
+      onloaderror: () => setFailedUrl(soundUrl),
+    })
+    setActiveAudio({ url: soundUrl, sound: audio })
+    return () => {
+      audio.unload()
+    }
+  }, [soundUrl])
+
+  useEffect(() => {
+    sound?.volume(volume)
+    sound?.rate(rate)
+    sound?.loop(loop)
+  }, [loop, rate, sound, volume])
 
   useEffect(() => {
     if (!sound) return
@@ -87,16 +108,16 @@ export default function usePronunciationSound(word: string, isLoop?: boolean) {
     unListens.push(addHowlListener(sound, 'play', () => setIsPlaying(true)))
     unListens.push(addHowlListener(sound, 'end', () => setIsPlaying(false)))
     unListens.push(addHowlListener(sound, 'pause', () => setIsPlaying(false)))
+    unListens.push(addHowlListener(sound, 'stop', () => setIsPlaying(false)))
     unListens.push(addHowlListener(sound, 'playerror', () => setIsPlaying(false)))
 
     return () => {
       setIsPlaying(false)
       unListens.forEach((unListen) => unListen())
-      ;(sound as Howl).unload()
     }
   }, [sound])
 
-  return { play, stop, isPlaying }
+  return { play, stop, isPlaying: isPlaying || speaking }
 }
 
 export function usePrefetchPronunciationSound(word: string | undefined) {

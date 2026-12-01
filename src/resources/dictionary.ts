@@ -1,5 +1,9 @@
+import medicalDictionaries from './medicalDictionaries.json'
 import type { Dictionary, DictionaryResource } from '@/typings/index'
 import { calcChapterCount } from '@/utils'
+
+export const MEDICAL_CATEGORY = '医学英语'
+export const DEFAULT_DICT_ID = 'medical-histology'
 
 // 中国考试
 const chinaExam: DictionaryResource[] = [
@@ -4292,6 +4296,15 @@ const indonesianDicts: DictionaryResource[] = [
  * Why arrays? Because it keeps the order across browsers.
  */
 export const dictionaryResources: DictionaryResource[] = [
+  ...medicalDictionaries.map(
+    (dictionary): DictionaryResource => ({
+      ...dictionary,
+      category: MEDICAL_CATEGORY,
+      tags: [MEDICAL_CATEGORY],
+      language: 'en',
+      languageCategory: 'en',
+    }),
+  ),
   ...chinaExam,
   ...internationalExam,
   ...childrenEnglish,
